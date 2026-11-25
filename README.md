@@ -1,19 +1,20 @@
 # Ruiqi Shu Homepage
 
-Academic homepage for Ruiqi Shu, built with Vite, React, and TypeScript. The design uses a full-width de Chirico cover, a warm paper background with Clay accents, a sticky profile column, locally bundled Source Serif 4 and DM Sans fonts, and larger reading typography. Mobile layouts use a single column; light and dark appearances are available.
+[Ruiqi Shu’s academic homepage](https://chiyodamomo01.github.io/) is built with Vite, React, and TypeScript. The design uses a full-width de Chirico cover, a warm paper background with Clay accents, a sticky profile column, locally bundled Source Serif 4 and DM Sans fonts, and larger reading typography. Mobile layouts use a single column; light and dark appearances are available.
 
 ## Development
 
 ```bash
 npm install
-npm run dev -- --host 127.0.0.1 --port 5173 --strictPort
+npm run dev
 ```
 
-Open **http://127.0.0.1:5173/**. The preview updates automatically when source files change.
+Open the URL printed by Vite to preview changes as you edit.
 
 ## Content and layout
 
-- `src/data/profile.ts`: personal details, publication records, news, experience, presentations, awards, and service.
+- `src/data/profile.ts`: personal details, news, experience, presentations, awards, and service.
+- `src/data/publications.ts` holds the paper titles, authors, roles, figures, and links. The default selection is set in `src/components/PublicationList.tsx`.
 - `src/data/blog.ts`: article registry and the first bilingual note, including references, formulas, and slides.
 - `src/data/posts/`: full Chinese and English content for the later notes, including figure captions and numerical tables.
 - `src/data/blogIndex.ts`: shared lightweight metadata for the blog and homepage previews.
@@ -40,9 +41,7 @@ The website and bilingual CVs share the Clay colors, Source Serif 4, DM Sans, an
 
 Edit `cv/ruiqi_shu_cv.tex` and `cv/ruiqi_shu_cv_zh.tex`, then run `npm run build:cv` from the project root. This requires XeLaTeX and the locally installed `Kaiti SC` font. The script compiles each document twice to resolve page numbers and links, then updates both `cv/` and the homepage's `public/files/` downloads.
 
-The CV design shares the homepage's warm paper color, Source Serif 4, DM Sans, brown links, and date column. The print fonts in `cv/fonts/` come from the same Fontsource packages as the website; their SIL Open Font License files are included. Both CVs retain all twelve publication records and use complete records on each page.
-
-Publications & Preprints defaults to a selection of papers, including NeuralPOM; visitors can view the full list and filter by year. Existing section anchors and blog article URLs are preserved.
+The CV design shares the homepage's warm paper color, Source Serif 4, DM Sans, brown links, and date column. The print fonts in `cv/fonts/` come from the same Fontsource packages as the website; their SIL Open Font License files are included. Both CVs list publications and preprints.
 
 ## Build
 
@@ -51,11 +50,10 @@ npm run build
 npm run lint
 ```
 
-The production build is written to `dist/`. To inspect it locally, run `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort` and open http://127.0.0.1:4173/.
+The production build is written to `dist/`. To inspect it locally, run `npm run preview` and open the URL printed by Vite.
 
 ## Deployment
 
-Deploy the generated static site to the GitHub Pages user repository:
-`ChiyodaMomo01/ChiyodaMomo01.github.io`.
+GitHub Actions builds and deploys the site to GitHub Pages on pushes to `main`.
 
 Do not commit files under `task/`; that directory contains planning material and may include credentials.

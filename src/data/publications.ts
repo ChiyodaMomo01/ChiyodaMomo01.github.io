@@ -12,11 +12,25 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
-    title: "New Wine in an Old Bottle: NeuralPOM: A Hybrid Ocean Forecast Model with Differentiable Dynamics and Staged Learning",
+    title: "Sounding the Black Box: Online Training of Embedded Neural Networks in Forward-Only Physical Simulators",
+    authors: "Ruiqi Shu, Tianrun Gao, Haomin Wen, Xiaomeng Huang",
+    venue: "arXiv preprint arXiv:2611.31964",
+    date: "2026",
+    role: "First author",
+    summary: "FORGE trains neural networks embedded in physical simulators using only forward runs. It estimates how changes in network outputs affect later simulation steps and uses that response to reduce trajectory error.",
+    links: [
+      { label: "arXiv", url: "https://arxiv.org/abs/2611.31964" },
+      { label: "PDF", url: "https://arxiv.org/pdf/2611.31964" },
+      { label: "GitHub", url: "https://github.com/ChiyodaMomo01/FORGE" },
+    ],
+    image: "/images/publications/forge-figure-2.png",
+  },
+  {
+    title: "New Wine in an Old Bottle – NeuralPOM: A Hybrid Ocean Forecast Model with Differentiable Dynamics and Staged Learning",
     authors: "Ruiqi Shu, Guangliang Liu, Ruijian Gou, Tianrun Gao, Haomin Wen, Hao Li, Xiaomeng Huang",
     venue: "arXiv preprint arXiv:2611.02460",
     date: "2026",
-    role: "Co-first author",
+    role: "First author",
     summary: "A hybrid ocean forecast model that couples differentiable Princeton Ocean Model dynamics with conservation-constrained neural corrections through three stages of training.",
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2611.02460" },
@@ -61,12 +75,12 @@ export const publications: Publication[] = [
     image: "/images/publications/exterior-embedding-neural-operator.png",
   },
   {
-    title: "Ocean-E2E: Hybrid Physics-Based and Data-Driven Global Forecasting of Extreme Marine Heatwaves with End-to-End Neural Assimilation [KDD 2026 AI4Sciences Track, CCF-A]",
+    title: "Ocean-E2E: Hybrid Physics-Based and Data-Driven Global Forecasting of Extreme Marine Heatwaves with End-to-End Neural Assimilation [KDD 2026, Oral]",
     authors: "Ruiqi Shu, Yuan Gao, Hao Wu, Ruijian Gou, Kun Wang, Yanfei Xiang, Fan Xu, Qingsong Wen, Xiaomeng Huang",
-    venue: "Accepted by KDD 2026 AI4Sciences Track (CCF-A), Oral Presentation (top 6.1%)",
+    venue: "KDD 2026, Oral",
     date: "2026",
     role: "First author",
-    summary: "Hybrid physics-based and data-driven forecasting of extreme marine heatwaves with end-to-end neural assimilation, selected as an oral presentation (top 6.1%).",
+    summary: "Hybrid physics-based and data-driven forecasting of extreme marine heatwaves with end-to-end neural assimilation.",
     links: [{ label: "arXiv", url: "https://arxiv.org/abs/2505.22071" }],
     image: "/images/publications/ocean-e2e.png",
   },

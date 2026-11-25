@@ -44,7 +44,7 @@ export const news: NewsItem[] = [
   {
     date: "May 16, 2026",
     label: "KDD 2026",
-    text: "Two papers were accepted to KDD 2026: Ocean-E2E to the AI4Sciences Track as first author and selected as an oral presentation (top 6.1%), and An Exterior-Embedding Neural Operator Framework for Preserving Conservation Laws to the Research Track as co-author. Congratulations to all collaborators.",
+    text: "KDD accepted my first-author paper Ocean-E2E (Oral) and our co-authored paper An Exterior-Embedding Neural Operator Framework for Preserving Conservation Laws (Research Track). Congratulations to all collaborators.",
   },
   {
     date: "May 2026",
@@ -87,16 +87,10 @@ export const awards: TimelineItem[] = [
   },
   {
     date: "2026",
-    title: "Comprehensive Scholarship",
-    place: "Tsinghua University",
-    detail: "University scholarship.",
-  },
-  {
-    date: "2026",
     title: "CAST Young Science and Technology Talent Development Program",
     place: "China Association for Science and Technology (CAST)",
     detail:
-      "Selected for the Doctoral Student Track (中国科协青年科技人才培育工程博士生专项计划，青培).",
+      "Selected for the Doctoral Student Track. 中国科协青年科技人才培育工程博士生专项计划（青培，原青托）。",
   },
   {
     date: "2022",
@@ -151,10 +145,10 @@ export const experience: TimelineItem[] = [
 export const presentations: TimelineItem[] = [
   {
     date: "Aug 2026",
-    title: "KDD 2026 · Oral Presentation",
+    title: "KDD 2026 · Oral",
     place: "Jeju, South Korea",
     detail:
-      "Presented first-author work Ocean-E2E: Hybrid Physics-Based and Data-Driven Global Forecasting of Extreme Marine Heatwaves with End-to-End Neural Assimilation in the AI4Sciences Track.",
+      "Presented first-author work Ocean-E2E: Hybrid Physics-Based and Data-Driven Global Forecasting of Extreme Marine Heatwaves with End-to-End Neural Assimilation.",
   },
   {
     date: "Jul 2026",
