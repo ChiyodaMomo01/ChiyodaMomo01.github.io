@@ -4,6 +4,7 @@ import { publications } from "../data/publications";
 import { profile } from "../data/profile";
 
 const selectedTitles = [
+  "Flipping the Coins:",
   "Sounding the Black Box:",
   "New Wine in an Old Bottle – NeuralPOM:",
   "HybridOM:",
