@@ -3,7 +3,7 @@ export type Publication = {
   authors: string;
   venue: string;
   date: string;
-  role: "First author" | "Co-first author" | "Co-first author and co-corresponding author" | "Co-author";
+  role: "First author" | "Co-first author" | "Co-author";
   summary: string;
   links: { label: string; url: string }[];
   image?: string;
@@ -16,7 +16,7 @@ export const publications: Publication[] = [
     authors: "Tianrun Gao, Ruiqi Feng, Haomin Wen, Tailin Wu, Liangqiong Qu, Xiaomeng Huang, Ruiqi Shu",
     venue: "arXiv preprint arXiv:2611.33716",
     date: "2026",
-    role: "Co-first author and co-corresponding author",
+    role: "Co-first author",
     summary: "EventFlip trains physical simulators with hard switches by replaying a trajectory after flipping a near-threshold switch. The change in loss between the two runs supplies the jump term missing from the ordinary path gradient.",
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2611.33716" },
