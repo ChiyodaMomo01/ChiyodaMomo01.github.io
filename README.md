@@ -27,6 +27,8 @@ Chinese text uses the system's Kai typeface (`Kaiti SC`, `STKaiti`, or `KaiTi`).
 
 The three-part **Some Thoughts on Hybrid Physics-AI Ocean and Atmosphere Models** series is available at `#blog/ocean-hybrid-ai-thinking-1`, `-2`, and `-3`, with Chinese/English switching. Parts 2 and 3 retain the original technical body, equations, numerical tables, eight figures, and reference lists; their opening work-promotion cards are omitted. Figure assets are served locally from `public/images/blog/`. Wide tables and equations scroll independently on small screens, and figure links open the original image. These later notes display the source month, November 2026, without inventing an exact publication day.
 
+The homepage shows the latest three research notes. Earlier notes expand in place, and the blog index lists every article. The bilingual series *When Physics Solvers Stop Being Differentiable* covers adjoints, FORGE, and EventFlip.
+
 ## Final appearance
 
 The chosen homepage is **Inside the Painting (05)** with the **Clay** palette. The production page opens directly on Giorgio de Chirico's *Gare Montparnasse (The Melancholy of Departure)*, followed by the academic content. The design and palette preview controls have been removed. Old `art` and `palette` query parameters are ignored and removed from the URL, so old links also open the final design. Light/dark appearance remains available and is remembered.

@@ -442,7 +442,11 @@ button:active,
 .news-archive {
   margin: 15px 0 0 113px;
 }
-.news-archive summary {
+.notes-archive {
+  margin-top: 15px;
+}
+.news-archive summary,
+.notes-archive summary {
   font-family: var(--sans);
   color: var(--muted);
   font-size: 13px;
@@ -452,7 +456,8 @@ button:active,
 .news-archive[open] {
   margin-left: 0;
 }
-.news-archive[open] summary {
+.news-archive[open] summary,
+.notes-archive[open] summary {
   margin-bottom: 18px;
 }
 .publication-controls {

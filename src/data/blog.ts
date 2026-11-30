@@ -1,3 +1,6 @@
+import { nondiff1 } from "./posts/nondiff1";
+import { nondiff2 } from "./posts/nondiff2";
+import { nondiff3 } from "./posts/nondiff3";
 import type { BlogPost } from "./blogTypes";
 import { oceanHybridThinking2 } from "./posts/oceanHybridThinking2";
 import { oceanHybridThinking3 } from "./posts/oceanHybridThinking3";
@@ -21,6 +24,9 @@ const references = [
 ];
 
 export const blogPosts: BlogPost[] = [
+  nondiff3,
+  nondiff2,
+  nondiff1,
   oceanHybridThinking3,
   oceanHybridThinking2,
   {

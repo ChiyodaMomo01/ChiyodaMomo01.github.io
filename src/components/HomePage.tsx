@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { blogIndex } from "../data/blogIndex";
+import type { BlogPostMetadata } from "../data/blogTypes";
 import {
   awards,
   experience,
@@ -13,6 +14,21 @@ import {
 import { PublicationList } from "./PublicationList";
 import { ArtFigure } from "./ArtDecoration";
 import type { ArtDesignId } from "../data/artDesigns";
+
+const recentNoteCount = 3;
+
+function NotePreview({ post }: { post: BlogPostMetadata }) {
+  return (
+    <a className="note-preview" href={`#blog/${post.slug}`}>
+      <time>{post.date}</time>
+      <h3>{post.title.en}</h3>
+      <p>{post.dek.en}</p>
+      <span className="note-read">
+        Read note <ArrowUpRight size={15} aria-hidden="true" />
+      </span>
+    </a>
+  );
+}
 
 function Timeline({
   items,
@@ -161,20 +177,17 @@ export function HomePage({ artDesign }: { artDesign: ArtDesignId }) {
             Visit the blog <ArrowUpRight size={15} aria-hidden="true" />
           </a>
         </div>
-        {blogIndex.map((post) => (
-          <a
-            className="note-preview"
-            href={`#blog/${post.slug}`}
-            key={post.slug}
-          >
-            <time>{post.date}</time>
-            <h3>{post.title.en}</h3>
-            <p>{post.dek.en}</p>
-            <span className="note-read">
-              Read note <ArrowUpRight size={15} aria-hidden="true" />
-            </span>
-          </a>
+        {blogIndex.slice(0, recentNoteCount).map((post) => (
+          <NotePreview post={post} key={post.slug} />
         ))}
+        {blogIndex.length > recentNoteCount && (
+          <details className="notes-archive">
+            <summary>Earlier notes ({blogIndex.length - recentNoteCount})</summary>
+            {blogIndex.slice(recentNoteCount).map((post) => (
+              <NotePreview post={post} key={post.slug} />
+            ))}
+          </details>
+        )}
       </section>
 
       <section

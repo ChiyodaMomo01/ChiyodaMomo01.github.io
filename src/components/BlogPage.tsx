@@ -1,17 +1,20 @@
 import { ArrowUpRight } from "lucide-react";
 import katex from "katex";
 import "katex/dist/katex.min.css";
-import { type Dispatch, type ReactNode, type SetStateAction, useMemo, useState } from "react";
-import { blogPosts, type BlogBlock, type BlogLanguage } from "../data/blog";
+import { type Dispatch, type ReactNode, type SetStateAction, lazy, useState } from "react";
+import { blogIndex } from "../data/blogIndex";
+import type { BlogBlock, BlogLanguage, BlogPost } from "../data/blogTypes";
 
-export default function BlogPage({ slug }: { slug: string | null }) {
-  const [language, setLanguage] = useState<BlogLanguage>("zh");
-  const activePost = useMemo(() => {
-    if (!slug) return null;
-    return blogPosts.find((post) => post.slug === slug) ?? null;
-  }, [slug]);
+type LanguageProps = {
+  language: BlogLanguage;
+  setLanguage: Dispatch<SetStateAction<BlogLanguage>>;
+};
 
-  if (slug && !activePost) {
+const ArticleRoute = lazy(async () => {
+  const { blogPosts } = await import("../data/blog");
+  function Article({ slug, ...languageProps }: { slug: string } & LanguageProps) {
+    const post = blogPosts.find((entry) => entry.slug === slug);
+    if (post) return <BlogArticle post={post} {...languageProps} />;
     return (
       <section className="blog-shell">
         <h1>Article not found</h1>
@@ -22,16 +25,12 @@ export default function BlogPage({ slug }: { slug: string | null }) {
       </section>
     );
   }
+  return { default: Article };
+});
 
-  if (activePost) {
-    return (
-      <BlogArticle
-        post={activePost}
-        language={language}
-        setLanguage={setLanguage}
-      />
-    );
-  }
+export default function BlogPage({ slug }: { slug: string | null }) {
+  const [language, setLanguage] = useState<BlogLanguage>("zh");
+  if (slug) return <ArticleRoute slug={slug} language={language} setLanguage={setLanguage} />;
 
   return (
     <section className="blog-shell section-shell" lang={language === "zh" ? "zh-CN" : "en"}>
@@ -48,7 +47,7 @@ export default function BlogPage({ slug }: { slug: string | null }) {
         <LanguageToggle language={language} setLanguage={setLanguage} />
       </div>
       <div className="blog-list">
-        {blogPosts.map((post) => (
+        {blogIndex.map((post) => (
           <article className="blog-card" key={post.slug}>
             <div className="blog-card-meta">
               <time>{post.date}</time>
@@ -71,10 +70,8 @@ function BlogArticle({
   language,
   setLanguage,
 }: {
-  post: (typeof blogPosts)[number];
-  language: BlogLanguage;
-  setLanguage: Dispatch<SetStateAction<BlogLanguage>>;
-}) {
+  post: BlogPost;
+} & LanguageProps) {
   return (
     <article className="blog-article section-shell" lang={language === "zh" ? "zh-CN" : "en"}>
       <a className="blog-back" href="#blog">
