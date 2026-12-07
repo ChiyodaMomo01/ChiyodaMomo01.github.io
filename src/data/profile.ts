@@ -120,7 +120,19 @@ export const awards: TimelineItem[] = [
 
 export const experience: TimelineItem[] = [
   {
-    date: "Nov 2025 - Present",
+    date: "Dec 2026 - Present",
+    title: "Research Intern",
+    place: "Institute of Artificial Intelligence (TeleAI), China Telecom",
+    detail: "Research on physically consistent video world models.",
+  },
+  {
+    date: "Dec 2026 - Present",
+    title: "Visiting Student",
+    place: "Shanghai Innovation Institute (SII)",
+    detail: "Research on numerical foundation models.",
+  },
+  {
+    date: "Nov 2025 - Dec 2026",
     title: "Research Intern",
     place: "Shanghai Academy of AI for Science",
     detail:

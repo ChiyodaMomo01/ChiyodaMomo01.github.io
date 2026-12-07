@@ -1,6 +1,6 @@
 # Ruiqi Shu Homepage
 
-[Ruiqi Shu’s academic homepage](https://chiyodamomo01.github.io/) is built with Vite, React, and TypeScript. The design uses a full-width de Chirico cover, a warm paper background with Clay accents, a sticky profile column, locally bundled Source Serif 4 and DM Sans fonts, and larger reading typography. Mobile layouts use a single column; light and dark appearances are available.
+[Ruiqi Shu’s academic homepage](https://chiyodamomo01.github.io/) is built with Vite, React, and TypeScript. The design uses a full-width de Chirico cover, a pure white background in light mode with Clay accents, a sticky profile column, locally bundled Source Serif 4 and DM Sans fonts, and larger reading typography. Mobile layouts use a single column; light and dark appearances are available.
 
 ## Development
 
@@ -43,7 +43,7 @@ The website and bilingual CVs share the Clay colors, Source Serif 4, DM Sans, an
 
 Edit `cv/ruiqi_shu_cv.tex` and `cv/ruiqi_shu_cv_zh.tex`, then run `npm run build:cv` from the project root. This requires XeLaTeX and the locally installed `Kaiti SC` font. The script compiles each document twice to resolve page numbers and links, then updates both `cv/` and the homepage's `public/files/` downloads.
 
-The CV design shares the homepage's warm paper color, Source Serif 4, DM Sans, brown links, and date column. The print fonts in `cv/fonts/` come from the same Fontsource packages as the website; their SIL Open Font License files are included. Both CVs list publications and preprints.
+The CV design shares the homepage's white light-mode background, Source Serif 4, DM Sans, brown links, and date column. The print fonts in `cv/fonts/` come from the same Fontsource packages as the website; their SIL Open Font License files are included. Both CVs list publications and preprints.
 
 ## Build
 
